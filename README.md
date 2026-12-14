@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is archived. Use [LeanTrustBuilders/challenge-gen](https://github.com/LeanTrustBuilders/challenge-gen) instead**,
+> where `ChallengeGen` is now developed.
+
 # ChallengeGen
 
 One declaration of a compiled Lean project, turned into a file that compiles on its own: its
